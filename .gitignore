@@ -1,0 +1,7 @@
+bin/
+obj/
+.vs/
+*.user
+inputs/*
+!inputs/*.sample.txt
+README.md
