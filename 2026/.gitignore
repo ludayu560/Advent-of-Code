@@ -5,4 +5,3 @@ obj/
 inputs/*
 !inputs/*.sample.txt
 README.md
-inputs/
